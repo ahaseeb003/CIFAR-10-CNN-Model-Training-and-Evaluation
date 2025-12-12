@@ -321,7 +321,7 @@ Why: Similar body shape, four legs, standing position
 ### **Option 2: Local Installation**
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/cifar10-cnn.git
+git clone https://github.com/ahaseeb003/CIFAR-10-CNN-Model-Training-and-Evaluation
 cd cifar10-cnn
 
 # 2. Install requirements
@@ -661,5 +661,6 @@ You've just completed a comprehensive journey through:
 Remember: **Every expert was once a beginner.** Keep coding, keep learning! 🚀
 
 ---
+
 
 **⭐ If you found this helpful, please star the repository!**
